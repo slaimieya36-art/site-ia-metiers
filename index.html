@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site statique sur l'impact de l'Intelligence Artificielle sur les métiers : disparition, transformation et émergence.">
+  <title>L'IA &amp; nos métiers — Accueil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="accueil.css">
+</head>
+<body>
+
+  <!-- ===== 1. EN-TÊTE : la bannière du site ===== -->
+  <header class="banniere">
+    <div class="banniere-texte">
+      <div class="marque">
+        <img src="logo.svg" alt="Logo du site L'IA et nos métiers" class="logo">
+        <span class="marque-nom">L'IA <em>&amp;</em> nos métiers</span>
+      </div>
+      <h1>Demain, qui fera <mark>notre travail</mark>&nbsp;?</h1>
+      <p class="accroche">Un petit voyage pour comprendre comment l'<abbr title="Intelligence Artificielle">IA</abbr>
+        fait disparaître certains métiers, en transforme d'autres et en invente de tout nouveaux.</p>
+      <a href="#categories" class="bouton">Découvrir les 3 familles de métiers</a>
+    </div>
+    <figure class="banniere-image">
+      <img src="hero.svg" alt="Illustration : un humain et un robot face à face, reliés par des points">
+    </figure>
+  </header>
+
+  <!-- ===== 2. MENU DE NAVIGATION ===== -->
+  <nav class="menu" aria-label="Menu principal">
+    <ul>
+      <li><a href="index.html" class="actif">Accueil</a></li>
+      <li><a href="disparition.html">Métiers en voie de disparition</a></li>
+      <li><a href="transformation.html">Métiers en transformation</a></li>
+      <li><a href="emergence.html">Métiers émergents</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- ===== 3. PRÉSENTATION GÉNÉRALE ===== -->
+    <section id="presentation" class="presentation">
+      <div class="presentation-texte">
+        <p class="sur-titre">Pourquoi ce site ?</p>
+        <h2>L'IA s'installe dans le monde du travail</h2>
+        <p>Il y a quelques années, l'intelligence artificielle ressemblait à un sujet de film. Aujourd'hui, elle lit nos factures,
+          répond au téléphone à la place d'un conseiller, aide le médecin à repérer une tumeur et écrit des lignes de code avec le développeur.
+          Elle est déjà <strong>dans les bureaux, les hôpitaux et les usines</strong>.</p>
+        <p>En tant qu'étudiante, je me suis posé une question simple : <em>« Est-ce que le métier que je prépare existera encore dans dix ans ? »</em>
+          Ce site est ma réponse. Il classe les métiers en trois familles, explique les technologies qui les changent,
+          et surtout, il montre les <strong>compétences à apprendre</strong> pour garder sa place.</p>
+        <blockquote>
+          <p>« L'IA ne remplacera pas les radiologues, mais les radiologues qui utilisent l'IA remplaceront ceux qui ne l'utilisent pas. »</p>
+          <cite>— Curtis Langlotz, radiologue à l'université Stanford</cite>
+        </blockquote>
+      </div>
+
+      <div class="chiffres">
+        <article class="chiffre">
+          <span class="nombre">170&nbsp;M</span>
+          <p>nouveaux emplois créés dans le monde d'ici 2030</p>
+          <small>Forum économique mondial, 2025</small>
+        </article>
+        <article class="chiffre">
+          <span class="nombre">39&nbsp;%</span>
+          <p>des compétences d'un travailleur vont changer ou devenir dépassées</p>
+          <small>Forum économique mondial, 2025</small>
+        </article>
+        <article class="chiffre">
+          <span class="nombre">1&nbsp;sur&nbsp;4</span>
+          <p>emploi dans le monde est exposé à l'IA générative</p>
+          <small>OIT, 2025</small>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 4. TABLEAU DES 3 CATÉGORIES ===== -->
+    <section id="categories" class="categories">
+      <p class="sur-titre">Les 3 familles</p>
+      <h2>Choisis une catégorie de métiers</h2>
+      <table class="tableau-categories">
+        <caption>Les trois façons dont l'IA touche les métiers</caption>
+        <thead>
+          <tr>
+            <th scope="col">Catégorie</th>
+            <th scope="col">Ce qui se passe</th>
+            <th scope="col">Exemples de métiers</th>
+            <th scope="col">Page</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><img src="cat-disparition.svg" alt="" class="vignette"><strong>Métiers en voie de disparition</strong></td>
+            <td>Les tâches répétitives sont faites par des machines plus rapides et moins chères.</td>
+            <td>Opérateur de saisie, agent de centre d'appels, caissier</td>
+            <td><a href="disparition.html" class="lien-categorie">Voir la page</a></td>
+          </tr>
+          <tr>
+            <td><img src="cat-transformation.svg" alt="" class="vignette"><strong>Métiers en transformation</strong></td>
+            <td>L'humain garde le métier mais travaille <em>avec</em> l'IA, comme avec un assistant.</td>
+            <td>Radiologue, développeur web, comptable</td>
+            <td><a href="transformation.html" class="lien-categorie">Voir la page</a></td>
+          </tr>
+          <tr>
+            <td><img src="cat-emergence.svg" alt="" class="vignette"><strong>Métiers émergents</strong></td>
+            <td>De nouveaux besoins apparaissent, donc de nouveaux métiers naissent.</td>
+            <td>Ingénieur prompt, éthicien de l'IA, auditeur d'algorithmes</td>
+            <td><a href="emergence.html" class="lien-categorie">Voir la page</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- ===== 5. PIED DE PAGE ===== -->
+  <footer class="pied">
+    <div class="pied-bloc">
+      <h3>Pour aller plus loin</h3>
+      <ul>
+        <li><a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/" target="_blank" rel="noopener">Forum économique mondial — Future of Jobs Report 2025</a></li>
+        <li><a href="https://researchrepository.ilo.org/esploro/outputs/encyclopediaEntry/Generative-AI-and-jobs-a-2025/995653517202676" target="_blank" rel="noopener">OIT — IA générative et emplois (2025)</a></li>
+        <li><a href="https://www.francetravail.fr/actualites/le-dossier/les-metiers-de-demain/ia-les-metiers-qui-recrutent-le.html" target="_blank" rel="noopener">France Travail — Les métiers de l'IA qui recrutent</a></li>
+        <li><a href="https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-voici-metiers-plus-menaces-intelligence-artificielle-selon-etudes-plus-recentes-w2t8-136354/" target="_blank" rel="noopener">Futura Sciences — Les métiers les plus menacés par l'IA</a></li>
+      </ul>
+    </div>
+    <div class="pied-bloc">
+      <h3>Le projet</h3>
+      <p>Mini-projet Programmation Web 1 — HTML5 &amp; CSS3<br>ISGT · Informatique de gestion · Année 2026-2027</p>
+      <address>Réalisé par Eya Slaimi</address>
+    </div>
+    <p class="copyright"><small>© 2026 · Site statique réalisé sans template, à la main.</small></p>
+  </footer>
+
+</body>
+</html>
