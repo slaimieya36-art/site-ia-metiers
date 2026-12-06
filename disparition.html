@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Métiers en voie de disparition — L'IA &amp; nos métiers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="categories.css">
+</head>
+<body class="page-disparition">
+
+  <!-- ===== EN-TÊTE ===== -->
+  <header class="entete">
+    <div class="entete-texte">
+      <p class="numero">Catégorie 01 / 03</p>
+      <h1>Métiers en voie de disparition</h1>
+      <p>Quand une tâche se répète tous les jours de la même façon, une machine peut apprendre à la faire. Ces métiers ne disparaissent pas du jour au lendemain, mais ils ont de moins en moins de postes.</p>
+    </div>
+    <figure class="entete-image">
+      <img src="cat-disparition.svg" alt="Illustration de la catégorie : métiers en voie de disparition">
+    </figure>
+  </header>
+
+  <!-- ===== MENU : sections de la page + retour accueil ===== -->
+  <nav class="menu" aria-label="Menu de la page">
+    <a href="index.html" class="retour">← Accueil</a>
+    <ul>
+      <li><a href="#presentation">Présentation</a></li>
+      <li><a href="#liste-metiers">Liste des métiers</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#video">Vidéo</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== CONTENU : main (sections) + aside (vidéo) côte à côte ===== -->
+  <div class="conteneur">
+    <main>
+      <section id="presentation">
+        <h2>Présentation</h2>
+        <p class="chapeau">Les technologies qui expliquent ce changement :</p>
+        <div class="grille-cartes">
+        <article class="carte">
+          <span class="carte-num">01</span>
+          <h3>La reconnaissance de texte (OCR) intelligente</h3>
+          <p>Avant, une personne recopiait à la main les factures et les formulaires dans un ordinateur. Aujourd'hui, un logiciel d'<abbr title="Optical Character Recognition">OCR</abbr> associé à l'IA « lit » un document scanné, comprend où se trouvent le nom, la date et le montant, puis remplit tout seul la base de données.</p>
+          <p class="exemple">Exemple : une banque traite des milliers de chèques par heure sans opérateur.</p>
+        </article>
+        <article class="carte">
+          <span class="carte-num">02</span>
+          <h3>Les agents vocaux basés sur l'IA générative</h3>
+          <p>Un agent vocal est un « robot qui parle ». Il comprend ce que dit le client, cherche la réponse et répond avec une voix naturelle, 24 heures sur 24. Il ne se fatigue pas et coûte moins cher qu'une équipe de conseillers.</p>
+          <p class="exemple">Exemple : suivre une commande ou changer un mot de passe sans parler à un humain.</p>
+        </article>
+        <article class="carte">
+          <span class="carte-num">03</span>
+          <h3>La vision par ordinateur et les caisses automatiques</h3>
+          <p>Des caméras et des capteurs reconnaissent les produits que l'on prend dans un magasin. Le paiement se fait seul, à la sortie ou sur une borne.</p>
+          <p class="exemple">Exemple : les caisses libre-service dans les grandes surfaces.</p>
+        </article>
+        </div>
+      </section>
+
+      <section id="liste-metiers">
+        <h2>Liste des métiers</h2>
+        <ul class="liste-metiers">
+        <li class="metier">
+          <h3>Opérateur de saisie de données</h3>
+          <p>Recopier des informations est la tâche la plus facile à automatiser.</p>
+          <p class="techno"><strong>Technologie :</strong> <span class="tag">OCR avancé + IA documentaire</span></p>
+        </li>
+        <li class="metier">
+          <h3>Agent de centre d'appels</h3>
+          <p>Les questions simples et répétées sont prises par des assistants vocaux.</p>
+          <p class="techno"><strong>Technologie :</strong> <span class="tag">Agents virtuels vocaux (IA générative)</span></p>
+        </li>
+        <li class="metier">
+          <h3>Caissier / caissière</h3>
+          <p>Le passage en caisse devient automatique dans beaucoup de magasins.</p>
+          <p class="techno"><strong>Technologie :</strong> <span class="tag">Vision par ordinateur, caisses libre-service</span></p>
+        </li>
+        <li class="metier">
+          <h3>Traducteur de documents simples</h3>
+          <p>Les textes courants (notices, e-mails) sont traduits en quelques secondes.</p>
+          <p class="techno"><strong>Technologie :</strong> <span class="tag">Traduction automatique neuronale</span></p>
+        </li>
+        </ul>
+      </section>
+
+      <section id="competences">
+        <h2>Principales compétences à acquérir</h2>
+        <p class="chapeau">Clique sur chaque compétence pour lire l'explication.</p>
+        <details open>
+          <summary>Compétences numériques de base</summary>
+          <p>Savoir utiliser et contrôler les outils qui remplacent la tâche.</p>
+        </details>
+        <details>
+          <summary>Relation client « humaine »</summary>
+          <p>Gérer les cas difficiles, l'émotion et les réclamations que la machine ne sait pas traiter.</p>
+        </details>
+        <details>
+          <summary>Apprendre à apprendre</summary>
+          <p>Suivre des formations courtes pour changer de poste rapidement.</p>
+        </details>
+        <details>
+          <summary>Vérification et contrôle qualité</summary>
+          <p>Relire et corriger ce que l'IA a produit.</p>
+        </details>
+      </section>
+    </main>
+
+    <aside id="video">
+      <h2>En vidéo</h2>
+      <div class="cadre-video">
+        <iframe src="https://www.youtube.com/embed/Z6YBbleqslk" title="Vidéo YouTube : les métiers les plus impactés par l'IA" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="le-saviez-vous">
+        <h3>Le saviez-vous ?</h3>
+        <p>Selon l'OIT (2025), le travail de bureau et administratif est la catégorie la plus exposée à l'IA générative.</p>
+      </div>
+      <div class="autres-categories">
+        <h3>Les autres catégories</h3>
+        <ul>
+        <li><a href="disparition.html" aria-current="page">En voie de disparition</a></li>
+        <li><a href="transformation.html">En transformation</a></li>
+        <li><a href="emergence.html">Émergents</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ===== PIED DE PAGE ===== -->
+  <footer class="pied">
+    <div class="pied-bloc">
+      <h3>Lire sur ce sujet</h3>
+      <ul>
+          <li><a href="https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-voici-metiers-plus-menaces-intelligence-artificielle-selon-etudes-plus-recentes-w2t8-136354/" target="_blank" rel="noopener">Futura Sciences — Les métiers les plus menacés par l&#x27;IA</a></li>
+          <li><a href="https://researchrepository.ilo.org/esploro/outputs/encyclopediaEntry/Generative-AI-and-jobs-a-2025/995653517202676" target="_blank" rel="noopener">OIT — IA générative et emplois (2025)</a></li>
+      </ul>
+    </div>
+    <div class="pied-bloc">
+      <h3>Sur les réseaux</h3>
+      <ul class="reseaux">
+          <li><a href="https://www.youtube.com/results?search_query=m%C3%A9tiers+qui+vont+dispara%C3%AEtre+IA" target="_blank" rel="noopener" class="reseau">YouTube</a></li>
+          <li><a href="https://www.linkedin.com/search/results/content/?keywords=automatisation%20emploi%20IA" target="_blank" rel="noopener" class="reseau">LinkedIn</a></li>
+      </ul>
+    </div>
+    <p class="copyright"><small>Mini-projet Programmation Web 1 · ESPRIT 2026-2027 · Aziz Baklouti</small></p>
+  </footer>
+
+</body>
+</html>

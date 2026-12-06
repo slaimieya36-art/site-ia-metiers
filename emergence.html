@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Métiers émergents — L'IA &amp; nos métiers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="categories.css">
+</head>
+<body class="page-emergence">
+
+  <!-- ===== EN-TÊTE ===== -->
+  <header class="entete">
+    <div class="entete-texte">
+      <p class="numero">Catégorie 03 / 03</p>
+      <h1>Métiers émergents</h1>
+      <p>Chaque grande invention crée des métiers qui n'existaient pas avant. Avec l'IA, il faut des personnes pour lui parler, la surveiller, la rendre juste et la contrôler.</p>
+    </div>
+    <figure class="entete-image">
+      <img src="cat-emergence.svg" alt="Illustration de la catégorie : métiers émergents">
+    </figure>
+  </header>
+
+  <!-- ===== MENU : sections de la page + retour accueil ===== -->
+  <nav class="menu" aria-label="Menu de la page">
+    <a href="index.html" class="retour">← Accueil</a>
+    <ul>
+      <li><a href="#presentation">Présentation</a></li>
+      <li><a href="#liste-metiers">Liste des métiers</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#video">Vidéo</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== CONTENU : main (sections) + aside (vidéo) côte à côte ===== -->
+  <div class="conteneur">
+    <main>
+      <section id="presentation">
+        <h2>Présentation</h2>
+        <p class="chapeau">Les technologies qui expliquent ce changement :</p>
+        <div class="grille-cartes">
+        <article class="carte">
+          <span class="carte-num">01</span>
+          <h3>Les grands modèles de langage</h3>
+          <p>Des IA comme les assistants conversationnels comprennent et écrivent du texte. Pour obtenir une bonne réponse, il faut bien formuler la demande (le <em>prompt</em>). C'est devenu un vrai savoir-faire.</p>
+          <p class="exemple">Exemple : préparer des prompts pour qu'une entreprise produise des rapports fiables.</p>
+        </article>
+        <article class="carte">
+          <span class="carte-num">02</span>
+          <h3>La réglementation de l'IA</h3>
+          <p>Les pays commencent à écrire des règles pour l'IA, comme le règlement européen sur l'IA (<abbr title="Artificial Intelligence Act">AI Act</abbr>). Les entreprises ont besoin de personnes qui connaissent ces règles.</p>
+          <p class="exemple">Exemple : vérifier qu'une IA de recrutement ne discrimine personne.</p>
+        </article>
+        <article class="carte">
+          <span class="carte-num">03</span>
+          <h3>La transparence des algorithmes</h3>
+          <p>Une IA peut se tromper ou être injuste si ses données sont mauvaises. Il faut des experts qui ouvrent la « boîte noire », testent et expliquent ses décisions.</p>
+          <p class="exemple">Exemple : contrôler l'algorithme qui accorde ou refuse un crédit.</p>
+        </article>
+        </div>
+      </section>
+
+      <section id="liste-metiers">
+        <h2>Liste des métiers</h2>
+        <ul class="liste-metiers">
+        <li class="metier">
+          <h3>Ingénieur prompt (prompt engineer)</h3>
+          <p>Il écrit les consignes qui permettent d'obtenir des réponses précises de l'IA.</p>
+          <p class="techno"><strong>Technologie :</strong> <span class="tag">Grands modèles de langage (LLM)</span></p>
+        </li>
+        <li class="metier">
+          <h3>Éthicien de l'IA</h3>
+          <p>Il veille à ce que l'IA respecte les personnes, la vie privée et l'égalité.</p>
+          <p class="techno"><strong>Technologie :</strong> <span class="tag">IA générative, systèmes de décision</span></p>
+        </li>
+        <li class="metier">
+          <h3>Auditeur d'algorithmes</h3>
+          <p>Il contrôle qu'un algorithme est fiable, juste et conforme à la loi.</p>
+          <p class="techno"><strong>Technologie :</strong> <span class="tag">Outils de test et d'explicabilité</span></p>
+        </li>
+        <li class="metier">
+          <h3>Entraîneur / annotateur d'IA</h3>
+          <p>Il prépare et corrige les données qui servent à « éduquer » l'IA.</p>
+          <p class="techno"><strong>Technologie :</strong> <span class="tag">Apprentissage supervisé</span></p>
+        </li>
+        </ul>
+      </section>
+
+      <section id="competences">
+        <h2>Principales compétences à acquérir</h2>
+        <p class="chapeau">Clique sur chaque compétence pour lire l'explication.</p>
+        <details open>
+          <summary>Bien formuler une demande</summary>
+          <p>Écrire des consignes claires, précises et testées.</p>
+        </details>
+        <details>
+          <summary>Bases en IA et en données</summary>
+          <p>Comprendre comment un modèle apprend et pourquoi il se trompe.</p>
+        </details>
+        <details>
+          <summary>Éthique et droit du numérique</summary>
+          <p>Connaître la protection des données et les règles sur l'IA.</p>
+        </details>
+        <details>
+          <summary>Curiosité et veille</summary>
+          <p>Le domaine change chaque mois : il faut se tenir à jour.</p>
+        </details>
+      </section>
+    </main>
+
+    <aside id="video">
+      <h2>En vidéo</h2>
+      <div class="cadre-video">
+        <iframe src="https://www.youtube.com/embed/Z6YBbleqslk" title="Vidéo YouTube : les métiers les plus impactés par l'IA" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="le-saviez-vous">
+        <h3>Le saviez-vous ?</h3>
+        <p>France Travail cite les prompt engineers et les data scientists parmi les nouveaux métiers qui accompagnent l'IA générative.</p>
+      </div>
+      <div class="autres-categories">
+        <h3>Les autres catégories</h3>
+        <ul>
+        <li><a href="disparition.html">En voie de disparition</a></li>
+        <li><a href="transformation.html">En transformation</a></li>
+        <li><a href="emergence.html" aria-current="page">Émergents</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ===== PIED DE PAGE ===== -->
+  <footer class="pied">
+    <div class="pied-bloc">
+      <h3>Lire sur ce sujet</h3>
+      <ul>
+          <li><a href="https://www.francetravail.fr/actualites/le-dossier/les-metiers-de-demain/ia-les-metiers-qui-recrutent-le.html" target="_blank" rel="noopener">France Travail — Les métiers de l&#x27;IA qui recrutent</a></li>
+          <li><a href="https://www.cidj.com/s-orienter/metiers/ingenieur-ingenieure-prompt" target="_blank" rel="noopener">CIDJ — Fiche métier : ingénieur prompt</a></li>
+      </ul>
+    </div>
+    <div class="pied-bloc">
+      <h3>Sur les réseaux</h3>
+      <ul class="reseaux">
+          <li><a href="https://www.youtube.com/results?search_query=nouveaux+m%C3%A9tiers+intelligence+artificielle" target="_blank" rel="noopener" class="reseau">YouTube</a></li>
+          <li><a href="https://www.linkedin.com/search/results/content/?keywords=prompt%20engineer" target="_blank" rel="noopener" class="reseau">LinkedIn</a></li>
+      </ul>
+    </div>
+    <p class="copyright"><small>Mini-projet Programmation Web 1 · ESPRIT 2026-2027 · Aziz Baklouti</small></p>
+  </footer>
+
+</body>
+</html>
