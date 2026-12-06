@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+  <rect width="300" height="220" rx="24" fill="#E2E8EC"/>
+  <circle cx="230" cy="60" r="34" fill="#CFD8DC"/>
+  <rect x="50" y="140" width="200" height="12" rx="6" fill="#263238"/>
+  <rect x="80" y="70" width="110" height="70" rx="8" fill="#F5F7F8" stroke="#00809B" stroke-width="3"/>
+  <g stroke="#7FD6E8" stroke-width="4" stroke-linecap="round"><line x1="94" y1="88" x2="170" y2="88"/><line x1="94" y1="102" x2="150" y2="102"/><line x1="94" y1="116" x2="160" y2="116"/></g>
+  <!-- personne qui s'efface -->
+  <g fill="none" stroke="#00809B" stroke-width="3" stroke-dasharray="5 6" opacity=".8">
+    <circle cx="225" cy="88" r="16"/><path d="M198 140c0-22 12-34 27-34s27 12 27 34"/>
+  </g>
+  <g fill="#00809B" opacity=".5"><circle cx="255" cy="70" r="3"/><circle cx="262" cy="58" r="2"/><circle cx="268" cy="80" r="2.5"/></g>
+  <text x="150" y="196" text-anchor="middle" font-family="Poppins, Arial" font-size="13" fill="#263238">saisie · caisse · centre d'appels</text>
+</svg>

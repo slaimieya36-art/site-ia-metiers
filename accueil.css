@@ -1,0 +1,304 @@
+/* =========================================================
+   accueil.css — Feuille de style de la PAGE PRINCIPALE
+   Palette « Anthracite & cyan » : gris clair, cyan, corail, jaune et anthracite
+   ========================================================= */
+
+/* ---------- 1. Variables : la "boîte de couleurs" ---------- */
+:root {
+  --gris-50: #F5F7F8;    /* fond très clair (gris) */
+  --gris-100: #E2E8EC;   /* fond des cartes */
+  --gris-200: #CFD8DC;   /* bordures douces */
+  --jaune: #FFD166;       /* surlignage, touches lumineuses */
+  --cyan-clair: #7FD6E8;  /* cyan doux */
+  --cyan: #00809B;        /* couleur principale (cyan foncé, lisible) */
+  --anthracite: #263238;  /* titres */
+  --anthracite-fonce: #1A2327; /* texte, pied de page */
+  --cyan-vif: #00A6C8;    /* cyan vif, décor */
+  --corail: #FF6B6B;      /* accent chaud */
+  --ombre: 0 12px 30px rgba(38, 50, 56, 0.12);
+  --rayon: 22px;
+  --police-titre: "Caudex", Georgia, serif;
+  --police-texte: "Caudex", Georgia, serif;
+}
+
+/* ---------- 2. Remise à zéro ---------- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--police-texte);
+  font-size: 1.06rem;   /* Caudex est un peu petite : on grossit légèrement */
+  color: var(--anthracite-fonce);
+  background-color: var(--gris-50);
+  line-height: 1.7;
+}
+
+::selection { background: var(--jaune); color: var(--anthracite-fonce); }
+
+img { max-width: 100%; display: block; }
+
+h1, h2, h3 { font-family: var(--police-titre); color: var(--anthracite); line-height: 1.2; font-weight: 700; }
+
+/* ---------- 3. Bannière (header) en Flexbox ---------- */
+.banniere {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px 8% 70px;
+  /* 3 couches : 2 taches de lumière (cyan et corail) (radial-gradient) + un dégradé de fond */
+  background:
+    radial-gradient(circle at 92% 12%, rgba(0, 166, 200, 0.35), transparent 28%),
+    radial-gradient(circle at 6% 95%, rgba(255, 107, 107, 0.25), transparent 32%),
+    linear-gradient(135deg, var(--gris-100) 0%, var(--gris-50) 60%);
+  border-bottom-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+  overflow: hidden;
+}
+
+.banniere-texte { flex: 1 1 50%; animation: apparition 1s ease-out both; }
+
+.marque { display: flex; align-items: center; gap: 12px; margin-bottom: 40px; }
+.logo { width: 54px; height: 54px; }
+.marque-nom { font-family: var(--police-titre); font-size: 1.3rem; font-weight: 700; color: var(--anthracite); }
+.marque-nom em { color: var(--cyan); }
+
+.banniere h1 { font-size: clamp(2.2rem, 4.5vw, 3.6rem); margin-bottom: 20px; }
+
+.banniere mark {
+  background: linear-gradient(transparent 60%, var(--jaune) 60%);
+  color: inherit;
+  padding: 0 4px;
+}
+
+.accroche { font-size: 1.1rem; max-width: 520px; margin-bottom: 30px; color: var(--anthracite); }
+
+abbr[title] { text-decoration: underline dotted var(--cyan); cursor: help; }
+
+.bouton {
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 50px;
+  background-color: var(--cyan);
+  color: var(--gris-50);
+  text-decoration: none;
+  font-weight: 500;
+  box-shadow: var(--ombre);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+.bouton:hover { transform: translateY(-4px); background-color: var(--anthracite); }
+
+.banniere-image { flex: 1 1 45%; animation: flotter 5s ease-in-out infinite; }
+
+/* ---------- 4. Menu (nav) en Flexbox ---------- */
+.menu {
+  position: sticky;
+  top: 16px;
+  z-index: 10;
+  margin: -32px auto 0;
+  width: fit-content;
+  max-width: 92%;
+  background-color: rgba(245, 247, 248, 0.92);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--gris-200);
+  border-radius: 50px;
+  box-shadow: var(--ombre);
+  padding: 8px;
+}
+
+.menu ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; list-style: none; }
+
+.menu a {
+  display: block;
+  padding: 10px 20px;
+  border-radius: 50px;
+  color: var(--anthracite);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.menu a:hover,
+.menu a.actif { background-color: var(--cyan); color: var(--gris-50); }
+
+/* ---------- 5. Section présentation ---------- */
+main { padding: 80px 8% 40px; }
+
+section { margin-bottom: 90px; }
+
+.sur-titre {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.8rem;
+  color: var(--corail);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+section h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 24px; }
+
+.presentation { display: flex; gap: 50px; align-items: flex-start; }
+.presentation-texte { flex: 3; }
+.presentation-texte p { margin-bottom: 16px; }
+
+/* Lettrine : la 1re lettre du 1er paragraphe est plus grande */
+.presentation-texte h2 + p::first-letter {
+  float: left;
+  font-family: var(--police-titre);
+  font-size: 3.6rem;
+  line-height: 1;
+  padding: 4px 10px 0 0;
+  color: var(--cyan);
+}
+
+blockquote {
+  margin-top: 26px;
+  padding: 22px 26px;
+  background-color: var(--gris-100);
+  border-left: 6px solid var(--cyan);
+  border-radius: 0 var(--rayon) var(--rayon) 0;
+  font-family: var(--police-titre);
+  font-style: italic;
+  font-size: 1.1rem;
+}
+blockquote cite { display: block; margin-top: 10px; font-size: 0.9rem; font-style: normal; color: var(--cyan); }
+
+/* Les 3 chiffres-clés */
+.chiffres { flex: 2; display: flex; flex-direction: column; gap: 18px; }
+
+.chiffre {
+  background-color: #fff;
+  border: 1px solid var(--gris-200);
+  border-radius: var(--rayon);
+  padding: 22px 24px;
+  box-shadow: var(--ombre);
+  transition: transform 0.35s ease;
+}
+.chiffre:hover { transform: rotate(-1.5deg) scale(1.03); }
+.chiffre:nth-child(2) { background-color: var(--gris-100); }
+.chiffre:nth-child(3) { background-color: var(--anthracite); color: var(--gris-50); }
+.chiffre:nth-child(3) .nombre { color: var(--jaune); }
+
+.nombre { font-family: var(--police-titre); font-size: 2.4rem; font-weight: 700; color: var(--cyan); }
+.chiffre small { display: block; margin-top: 6px; opacity: 0.7; font-size: 0.75rem; }
+
+/* ---------- 6. Tableau des catégories ---------- */
+.tableau-categories {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 14px;
+}
+
+.tableau-categories caption {
+  caption-side: bottom;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--cyan);
+  padding-top: 6px;
+}
+
+.tableau-categories th {
+  text-align: left;
+  padding: 0 20px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--cyan);
+}
+
+.tableau-categories td {
+  padding: 20px;
+  background-color: #fff;
+  border-top: 1px solid var(--gris-200);
+  border-bottom: 1px solid var(--gris-200);
+  vertical-align: middle;
+}
+.tableau-categories td:first-child { border-left: 1px solid var(--gris-200); border-radius: var(--rayon) 0 0 var(--rayon); }
+.tableau-categories td:last-child  { border-right: 1px solid var(--gris-200); border-radius: 0 var(--rayon) var(--rayon) 0; }
+
+.tableau-categories tbody tr { transition: transform 0.3s ease; }
+.tableau-categories tbody tr:hover { transform: translateX(8px); }
+.tableau-categories tbody tr:nth-child(even) td { background-color: var(--gris-100); }
+
+.vignette {
+  width: 90px;
+  border-radius: 14px;
+  margin-bottom: 8px;
+  transition: transform 0.4s ease;
+}
+tr:hover .vignette { transform: scale(1.15); }
+
+.lien-categorie {
+  white-space: nowrap;
+  color: var(--cyan);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid var(--jaune);
+  transition: color 0.3s;
+}
+.lien-categorie::after { content: " →"; }
+.lien-categorie:hover { color: var(--anthracite); }
+
+/* ---------- 7. Pied de page (footer) en Flexbox ---------- */
+.pied {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 60px 8% 24px;
+  background-color: var(--anthracite-fonce);
+  color: var(--gris-100);
+  border-top-left-radius: 60px;
+  border-top-right-radius: 60px;
+}
+
+.pied-bloc { flex: 1 1 300px; }
+.pied h3 { color: var(--jaune); margin-bottom: 14px; }
+.pied ul { list-style: none; }
+.pied li { margin-bottom: 8px; }
+.pied a { color: var(--gris-100); text-decoration: none; transition: color 0.3s, padding-left 0.3s; }
+.pied a:hover { color: var(--jaune); padding-left: 6px; }
+
+/* Les liens qui sortent du site reçoivent une petite flèche */
+.pied a[href^="http"]::after { content: " ↗"; font-size: 0.8em; }
+
+address { font-style: normal; margin-top: 10px; color: var(--jaune); }
+
+.copyright { flex-basis: 100%; text-align: center; padding-top: 20px; border-top: 1px solid rgba(207, 216, 220, 0.2); opacity: 0.7; }
+
+/* ---------- 8. Animations (keyframes) ---------- */
+@keyframes flotter {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-16px); }
+}
+
+@keyframes apparition {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- 9. Responsive (media queries) ---------- */
+/* Tablettes */
+@media (max-width: 900px) {
+  .banniere { flex-direction: column-reverse; text-align: center; padding-top: 30px; }
+  .marque { justify-content: center; }
+  .accroche { margin-left: auto; margin-right: auto; }
+  .banniere-image { flex: none; width: 100%; max-width: 340px; }
+  .presentation { flex-direction: column; }
+  .chiffres { flex-direction: row; flex-wrap: wrap; }
+  .chiffre { flex: 1 1 200px; }
+}
+
+/* Téléphones */
+@media (max-width: 600px) {
+  .menu { position: static; border-radius: 24px; }
+  .menu ul { flex-direction: column; }
+  .tableau-categories thead { display: none; }
+  .tableau-categories tr { display: flex; flex-direction: column; margin-bottom: 18px; }
+  .tableau-categories td { border: 1px solid var(--gris-200) !important; border-radius: 0 !important; }
+  .tableau-categories td:first-child { border-radius: var(--rayon) var(--rayon) 0 0 !important; }
+  .tableau-categories td:last-child  { border-radius: 0 0 var(--rayon) var(--rayon) !important; }
+  .banniere, .pied { border-radius: 0 0 30px 30px; }
+  .pied { border-radius: 30px 30px 0 0; }
+}

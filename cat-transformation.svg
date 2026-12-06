@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+  <rect width="300" height="220" rx="24" fill="#E2E8EC"/>
+  <circle cx="70" cy="60" r="30" fill="#CFD8DC"/>
+  <!-- deux mains qui collaborent -->
+  <path d="M30 130h70l30-14c10-4 18 6 10 14l-26 22H30z" fill="#FFD166"/>
+  <path d="M270 130h-70l-30-14c-10-4-18 6-10 14l26 22h84z" fill="#F5F7F8" stroke="#00809B" stroke-width="3"/>
+  <!-- engrenage -->
+  <g transform="translate(150 66)"><g>
+    <circle r="26" fill="#263238"/><circle r="10" fill="#E2E8EC"/>
+    <g fill="#263238"><rect x="-6" y="-38" width="12" height="14" rx="3"/><rect x="-6" y="24" width="12" height="14" rx="3"/><rect x="24" y="-6" width="14" height="12" rx="3"/><rect x="-38" y="-6" width="14" height="12" rx="3"/></g>
+    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+  </g></g>
+  <text x="150" y="196" text-anchor="middle" font-family="Poppins, Arial" font-size="13" fill="#263238">radiologue · développeur · juriste</text>
+</svg>

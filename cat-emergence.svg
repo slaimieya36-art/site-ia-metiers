@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+  <rect width="300" height="220" rx="24" fill="#E2E8EC"/>
+  <circle cx="230" cy="70" r="36" fill="#CFD8DC"/>
+  <rect x="110" y="130" width="80" height="34" rx="8" fill="#263238"/>
+  <path d="M150 130V82" stroke="#00809B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M150 104c-26 0-36-18-36-30 22 0 36 12 36 30z" fill="#FFD166"/>
+  <path d="M150 92c22 0 34-16 34-28-20 0-34 10-34 28z" fill="#7FD6E8"/>
+  <!-- ampoule idée -->
+  <g transform="translate(230 70)">
+    <circle r="16" fill="#F5F7F8" stroke="#00809B" stroke-width="3"/><rect x="-7" y="15" width="14" height="8" rx="2" fill="#00809B"/>
+    <g stroke="#FF6B6B" stroke-width="3" stroke-linecap="round"><line x1="0" y1="-24" x2="0" y2="-32"/><line x1="22" y1="-10" x2="29" y2="-14"/><line x1="-22" y1="-10" x2="-29" y2="-14"/></g>
+  </g>
+  <text x="150" y="196" text-anchor="middle" font-family="Poppins, Arial" font-size="13" fill="#263238">prompt · éthique · audit d'algorithmes</text>
+</svg>

@@ -1,0 +1,304 @@
+/* =========================================================
+   categories.css — Feuille de style COMMUNE aux 3 pages
+   (disparition, transformation, émergence)
+   Même structure + même style = unité visuelle du site
+   ========================================================= */
+
+/* ---------- 1. Variables ---------- */
+:root {
+  --gris-50: #F5F7F8;    /* fond très clair (gris) */
+  --gris-100: #E2E8EC;   /* fond des cartes */
+  --gris-200: #CFD8DC;   /* bordures douces */
+  --jaune: #FFD166;       /* surlignage, touches lumineuses */
+  --cyan-clair: #7FD6E8;  /* cyan doux */
+  --cyan: #00809B;        /* couleur principale (cyan foncé, lisible) */
+  --anthracite: #263238;  /* titres */
+  --anthracite-fonce: #1A2327; /* texte, pied de page */
+  --cyan-vif: #00A6C8;    /* cyan vif, décor */
+  --corail: #FF6B6B;      /* accent chaud */
+  --accent: var(--cyan);          /* couleur qui change selon la page */
+  --ombre: 0 12px 30px rgba(38, 50, 56, 0.12);
+  --rayon: 22px;
+  --police-titre: "Caudex", Georgia, serif;
+  --police-texte: "Caudex", Georgia, serif;
+}
+
+/* Chaque page garde la même palette mais avec un accent un peu différent */
+body.page-disparition   { --accent: #D64545; }  /* corail foncé : alerte douce */
+body.page-transformation{ --accent: #00809B; }  /* cyan : évolution */
+body.page-emergence     { --accent: #B07D00; }  /* jaune foncé : nouveauté, idée */
+
+/* ---------- 2. Remise à zéro ---------- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--police-texte); font-size: 1.06rem; color: var(--anthracite-fonce); background-color: var(--gris-50); line-height: 1.7; }
+img { max-width: 100%; display: block; }
+h1, h2, h3 { font-family: var(--police-titre); color: var(--anthracite); line-height: 1.25; font-weight: 700; }
+::selection { background: var(--jaune); }
+abbr[title] { text-decoration: underline dotted var(--accent); cursor: help; }
+
+/* ---------- 3. En-tête en Flexbox ---------- */
+.entete {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 50px 8% 80px;
+  background:
+    radial-gradient(circle at 95% 10%, rgba(0, 166, 200, 0.3), transparent 25%),
+    radial-gradient(circle at 4% 92%, rgba(255, 107, 107, 0.22), transparent 30%),
+    linear-gradient(120deg, var(--gris-100), var(--gris-50));
+  border-bottom-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+}
+.entete-texte { flex: 1 1 55%; animation: monter 0.9s ease-out both; }
+.entete-image { flex: 1 1 35%; max-width: 380px; animation: monter 0.9s 0.2s ease-out both; }
+.entete-image img { border-radius: var(--rayon); box-shadow: var(--ombre); transform: rotate(2deg); transition: transform 0.5s; }
+.entete-image img:hover { transform: rotate(0deg) scale(1.05); }
+
+.numero {
+  display: inline-block;
+  padding: 4px 14px;
+  margin-bottom: 14px;
+  border: 1px solid var(--accent);
+  border-radius: 50px;
+  color: var(--accent);
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.entete h1 { font-size: clamp(2rem, 4vw, 3.2rem); margin-bottom: 14px; }
+.entete-texte > p:last-child { max-width: 560px; font-size: 1.05rem; color: var(--anthracite); }
+
+/* ---------- 4. Menu collant (sticky) en Flexbox ---------- */
+.menu {
+  position: sticky;
+  top: 14px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 84%;
+  margin: -30px auto 0;
+  padding: 8px;
+  background-color: rgba(245, 247, 248, 0.93);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--gris-200);
+  border-radius: 50px;
+  box-shadow: var(--ombre);
+}
+.menu ul { display: flex; flex-wrap: wrap; gap: 4px; list-style: none; }
+.menu a {
+  display: block;
+  padding: 9px 18px;
+  border-radius: 50px;
+  color: var(--anthracite);
+  text-decoration: none;
+  font-size: 0.92rem;
+  transition: background-color 0.3s, color 0.3s;
+}
+.menu ul a:hover { background-color: var(--gris-100); color: var(--accent); }
+.menu .retour { align-self: center; background-color: var(--anthracite); color: var(--gris-50); }
+.menu .retour:hover { background-color: var(--accent); }
+
+/* ---------- 5. Conteneur : main + aside côte à côte (Flexbox) ---------- */
+.conteneur {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 70px 8% 50px;
+}
+main { flex: 1 1 65%; min-width: 0; }
+aside { flex: 0 0 32%; position: sticky; top: 100px; }
+
+section { margin-bottom: 70px; scroll-margin-top: 100px; }
+
+/* Petit trait décoratif avant chaque titre de section */
+section > h2 { position: relative; font-size: 2rem; padding-left: 22px; margin-bottom: 10px; }
+section > h2::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 8px; bottom: 8px;
+  width: 6px;
+  border-radius: 6px;
+  background-color: var(--accent);
+}
+.chapeau { color: var(--cyan); font-style: italic; margin-bottom: 24px; }
+
+/* ---------- 6. Articles (cartes) en Flexbox ---------- */
+.grille-cartes { display: flex; flex-wrap: wrap; gap: 22px; }
+
+.carte {
+  flex: 1 1 260px;
+  position: relative;
+  padding: 28px 24px 22px;
+  background-color: #fff;
+  border: 1px solid var(--gris-200);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  animation: monter 0.8s ease-out backwards; /* "backwards" : le :hover reste actif après l'animation */
+}
+.carte:nth-child(2) { animation-delay: 0.15s; }
+.carte:nth-child(3) { animation-delay: 0.3s; }
+.carte:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(38, 50, 56, 0.2); }
+
+.carte-num {
+  position: absolute;
+  top: -16px; right: 20px;
+  font-family: var(--police-titre);
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: var(--gris-200);
+  transition: color 0.35s;
+}
+.carte:hover .carte-num { color: var(--accent); }
+.carte h3 { font-size: 1.2rem; margin-bottom: 10px; padding-right: 40px; }
+.carte p { font-size: 0.95rem; margin-bottom: 10px; }
+.carte .exemple {
+  margin: 0;
+  padding: 10px 14px;
+  background-color: var(--gris-100);
+  border-radius: 12px;
+  font-size: 0.85rem;
+  color: var(--anthracite);
+}
+
+/* ---------- 7. Liste des métiers ---------- */
+.liste-metiers { list-style: none; counter-reset: metier; display: flex; flex-direction: column; gap: 16px; }
+
+.metier {
+  counter-increment: metier;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  padding: 20px 24px 20px 80px;
+  position: relative;
+  background-color: var(--gris-100);
+  border-radius: var(--rayon);
+  transition: background-color 0.3s, transform 0.3s;
+}
+.metier::before {
+  content: counter(metier, decimal-leading-zero);
+  position: absolute;
+  left: 22px; top: 18px;
+  font-family: var(--police-titre);
+  font-size: 1.8rem;
+  color: var(--accent);
+}
+.metier:hover { background-color: #fff; transform: scale(1.02); box-shadow: var(--ombre); }
+.metier h3 { flex-basis: 100%; font-size: 1.2rem; }
+.metier p { flex-basis: 100%; }
+.techno { font-size: 0.9rem; }
+
+.tag {
+  display: inline-block;
+  padding: 2px 12px;
+  border-radius: 50px;
+  background-color: var(--accent);
+  color: #fff;
+  font-size: 0.8rem;
+}
+
+/* ---------- 8. Compétences (details / summary) ---------- */
+details {
+  margin-bottom: 12px;
+  border: 1px solid var(--gris-200);
+  border-radius: 16px;
+  background-color: #fff;
+  overflow: hidden;
+}
+summary {
+  cursor: pointer;
+  padding: 16px 20px;
+  font-weight: 500;
+  color: var(--anthracite);
+  list-style: none;
+  transition: background-color 0.3s;
+}
+summary::-webkit-details-marker { display: none; }
+summary::before { content: "+"; display: inline-block; width: 26px; color: var(--accent); font-weight: 600; transition: transform 0.3s; }
+details[open] summary { background-color: var(--gris-100); }
+details[open] summary::before { transform: rotate(45deg); }
+details p { padding: 12px 20px 18px 46px; }
+
+/* ---------- 9. Aside : vidéo + encadrés ---------- */
+aside {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
+  background-color: #fff;
+  border: 1px solid var(--gris-200);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+}
+aside h2 { font-size: 1.5rem; }
+
+/* Astuce pour garder la vidéo au format 16/9 */
+.cadre-video { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background-color: var(--anthracite-fonce); }
+.cadre-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+.le-saviez-vous { padding: 18px; border-radius: 16px; background-color: var(--anthracite); color: var(--gris-50); }
+.le-saviez-vous h3 { color: var(--jaune); font-size: 1.1rem; margin-bottom: 6px; }
+
+.autres-categories ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.autres-categories a { color: var(--anthracite); text-decoration: none; transition: color 0.3s, padding-left 0.3s; }
+.autres-categories a:hover { color: var(--accent); padding-left: 8px; }
+.autres-categories a[aria-current="page"] { color: var(--accent); font-weight: 600; }
+.autres-categories a[aria-current="page"]::before { content: "● "; }
+
+/* ---------- 10. Pied de page en Flexbox ---------- */
+.pied {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 50px 8% 22px;
+  background-color: var(--anthracite-fonce);
+  color: var(--gris-100);
+  border-top-left-radius: 60px;
+  border-top-right-radius: 60px;
+}
+.pied-bloc { flex: 1 1 300px; }
+.pied h3 { color: var(--jaune); margin-bottom: 12px; }
+.pied ul { list-style: none; }
+.pied li { margin-bottom: 8px; }
+.pied a { color: var(--gris-100); text-decoration: none; transition: color 0.3s; }
+.pied a:hover { color: var(--jaune); }
+.pied a[target="_blank"]::after { content: " ↗"; font-size: 0.8em; }
+
+.reseaux { display: flex; gap: 12px; }
+.reseau {
+  display: inline-block;
+  padding: 8px 18px;
+  border: 1px solid var(--jaune);
+  border-radius: 50px;
+  transition: background-color 0.3s, color 0.3s;
+}
+.reseau:hover { background-color: var(--jaune); color: var(--anthracite-fonce) !important; }
+.copyright { flex-basis: 100%; text-align: center; padding-top: 18px; border-top: 1px solid rgba(207, 216, 220, 0.2); opacity: 0.7; }
+
+/* ---------- 11. Animation ---------- */
+@keyframes monter {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- 12. Responsive ---------- */
+@media (max-width: 1000px) {
+  .conteneur { flex-direction: column; }
+  aside { position: static; width: 100%; }
+}
+
+@media (max-width: 700px) {
+  .entete { flex-direction: column; text-align: center; padding: 36px 6% 70px; }
+  .entete-image { flex: none; width: 100%; }
+  .entete-texte > p:last-child { margin: 0 auto; }
+  .menu { position: static; flex-direction: column; border-radius: 24px; width: 92%; }
+  .menu ul { justify-content: center; }
+  .conteneur { padding: 50px 5%; }
+  .metier { padding-left: 24px; padding-top: 56px; }
+  .pied { border-radius: 30px 30px 0 0; }
+}
